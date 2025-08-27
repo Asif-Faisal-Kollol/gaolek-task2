@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panto - Furniture</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <!-- Background Image -->
+    <img src="1.png" alt="Background" class="hero-bg">
+
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="logo">Panto</div>
+
+      <!-- Center Menu -->
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="#">Furniture ▾</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Bag Icon with Badge -->
+      <div class="nav-icons">
+        <div class="bag">
+          <img src="Bag.png" alt="Bag">
+          <span class="badge">0</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <h1>Make Your Interior More <br> Minimalistic & Modern</h1>
+      <p>Turn your room with panto into a lot more minimalist and modern with ease and speed</p>
+      
+      <!-- Search Box -->
+      <div class="search-box">
+        <input type="text" placeholder="Search furniture">
+        <button id="searchBtn">
+          <!-- Add your own icon here -->
+          <img src="search.png" alt="search">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choosing Us Section -->
+  <section class="why-us">
+    <div class="why-row">
+      <h2>Why Choosing Us</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>Luxury facilities</h3>
+          <p>The advantage of hiring a workspace with us is that gives you comfortable service and all-around facilities.</p>
+          <a href="#">More Info →</a>
+        </div>
+        <div class="feature">
+          <h3>Affordable Price</h3>
+          <p>You can get a workspace of the highest quality at an affordable price and still enjoy the facilities that are here.</p>
+          <a href="#">More Info →</a>
+        </div>
+        <div class="feature">
+          <h3>Many Choices</h3>
+          <p>We provide many unique workspace choices so that you can choose the workspace to your liking.</p>
+          <a href="#">More Info →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--2nd page-->
+  <!-- Best Selling Product -->
+<section class="best-selling">
+  <h2>Best Selling Product</h2>
+
+  <!-- Category pills (static look, you can wire later) -->
+  <div class="category-pills">
+    <button class="pill active">Chair</button>
+    <button class="pill">Beds</button>
+    <button class="pill">Sofa</button>
+    <button class="pill">Lamp</button>
+  </div>
+
+  <div class="products-wrap">
+    <!-- Left arrow -->
+    <button class="arrow left" aria-label="Previous">
+      <span>←</span>
+    </button>
+
+    <!-- Cards row -->
+    <div class="cards-row" id="cardsRow">
+      <!-- CARD 1 -->
+      <article class="product-card">
+        <div class="product-media">
+          <!-- put your chair image here -->
+          <img src="c1.png" alt="Sakarias Armchair">
+        </div>
+        <div class="product-body">
+          <span class="product-type">Chair</span>
+          <h3 class="product-title">Sakarias Armchair</h3>
+          <div class="stars" aria-label="5 out of 5">★★★★★</div>
+          <div class="product-meta">
+            <span class="price">$ 392</span>
+            <button class="add-btn" aria-label="Add">
+              +
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="product-card">
+        <div class="product-media">
+          <img src="c2.png" alt="Baltsar Chair">
+        </div>
+        <div class="product-body">
+          <span class="product-type">Chair</span>
+          <h3 class="product-title">Baltsar Chair</h3>
+          <div class="stars">★★★★★</div>
+          <div class="product-meta">
+            <span class="price">$ 299</span>
+            <button class="add-btn">+</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="product-card">
+        <div class="product-media">
+          <img src="c3.png" alt="Anjay Chair">
+        </div>
+        <div class="product-body">
+          <span class="product-type">Chair</span>
+          <h3 class="product-title">Anjay Chair</h3>
+          <div class="stars">★★★★★</div>
+          <div class="product-meta">
+            <span class="price">$ 519</span>
+            <button class="add-btn">+</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 4 -->
+      <article class="product-card">
+        <div class="product-media">
+          <img src="c4.png" alt="Nyantuy Chair">
+        </div>
+        <div class="product-body">
+          <span class="product-type">Chair</span>
+          <h3 class="product-title">Nyantuy Chair</h3>
+          <div class="stars">★★★★★</div>
+          <div class="product-meta">
+            <span class="price">$ 921</span>
+            <button class="add-btn">+</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Right arrow -->
+    <button class="arrow right" aria-label="Next">
+      <span>→</span>
+    </button>
+  </div>
+
+  <a class="view-all" href="#">View All →</a>
+</section>
+
+<!--3rd page-->
+
+<section class="experience-section">
+  <div class="experience-container">
+    <!-- Left Side: Image -->
+    <div class="experience-image">
+      <img src="3.png" alt="Living Room">
+    </div>
+
+    <!-- Right Side: Text -->
+    <div class="experience-content">
+      <p class="subtitle">EXPERIENCES</p>
+      <h2>We Provide You The <br> Best Experience</h2>
+      <p>
+        You don’t have to worry about the result because all of these interiors 
+        are made by people who are professionals in their fields with an elegant 
+        and luxurious style and with premium quality materials.
+      </p>
+      <a href="#" class="more-info">More Info →</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- 4th Page: Materials Section -->
+<section class="materials-section">
+  <div class="materials-container">
+    
+    <!-- Left Content -->
+    <div class="materials-text">
+      <p class="subtitle">MATERIALS</p>
+      <h2>Very Serious Materials For Making Furniture</h2>
+      <p>
+        Because panto was very serious about designing furniture for our 
+        environment, using a very expensive and famous capital but at a 
+        relatively low price
+      </p>
+      <a href="#" class="more-info">More Info →</a>
+    </div>
+
+    <!-- Right Images -->
+    <div class="materials-images">
+      <div class="left-stack">
+        <img src="m1.png" alt="Material 1">
+        <img src="m2.png" alt="Material 2">
+      </div>
+      <div class="right-big">
+        <img src="m3.png" alt="Material 3">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!--fifth page-->
+
+<!-- 5th Page: Testimonials Section -->
+<section class="testimonials-section">
+  <p class="subtitle">TESTIMONIALS</p>
+  <h2>Our Client Reviews</h2>
+
+  <div class="testimonials-container">
+    <!-- Left Arrow -->
+    <button class="arrow left" aria-label="Previous">←</button>
+
+    <!-- Testimonial Cards -->
+    <div class="testimonials-row" id="testimonialsRow">
+      
+      <!-- Card 1 -->
+      <article class="testimonial-card">
+        <div class="testimonial-image">
+          <img src="cl1.png" alt="Room Image 1">
+        </div>
+        <div class="testimonial-content">
+          <img src="client1.png" alt="Client 1" class="client-photo">
+          <h3>Bang Upin</h3>
+          <span class="client-role">Pedagang Asongan</span>
+          <p>“Terimakasih banyak, kini ruanganku menjadi lebih mewah dan terlihat mahal”</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="testimonial-card">
+        <div class="testimonial-image">
+          <img src="cl2.png" alt="Room Image 2">
+        </div>
+        <div class="testimonial-content">
+          <img src="client2.png" alt="Client 2" class="client-photo">
+          <h3>Ibuk Sukijan</h3>
+          <span class="client-role">Ibu Rumah Tangga</span>
+          <p>“Makasih Panto, aku sekarang berasa tinggal di apartment karena barang-barang yang terlihat mewah”</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="testimonial-card">
+        <div class="testimonial-image">
+          <img src="cl3.png" alt="Room Image 3">
+        </div>
+        <div class="testimonial-content">
+          <img src="client3.png" alt="Client 3" class="client-photo">
+          <h3>Mpok Ina</h3>
+          <span class="client-role">Karyawan Swasta</span>
+          <p>“Sangat terjangkau untuk kantong saya yang tidak terlalu banyak”</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Right Arrow -->
+    <button class="arrow right" aria-label="Next">→</button>
+  </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Left: Logo + Description -->
+    <div class="footer-brand">
+      <h2>Panto</h2>
+      <p>
+        The advantage of hiring a workspace with us is that gives you comfortable service
+        and all-around facilities.
+      </p>
+      <p class="copyright">Copyright © 2021</p>
+    </div>
+
+    <!-- Center: Links -->
+    <div class="footer-links">
+      <div class="footer-column">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Email Marketing</a></li>
+          <li><a href="#">Campaigns</a></li>
+          <li><a href="#">Branding</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Furniture</h3>
+        <ul>
+          <li><a href="#">Beds</a></li>
+          <li><a href="#">Chair</a></li>
+          <li><a href="#">All</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <ul class="social-links">
+          <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+          <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+          <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <a href="#">Terms & Conditions</a>
+    <a href="#">Privacy Policy</a>
+  </div>
+</footer>
+
+
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
